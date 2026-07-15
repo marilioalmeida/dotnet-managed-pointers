@@ -2,7 +2,7 @@
 
 Runnable companion code for the post **"Managed pointers: .NET's third kind of reference"**.
 
-- 🇬🇧 English — https://www.marilioalmeida.com/blog/managed-pointers/
+- 🇺🇸 English — https://www.marilioalmeida.com/blog/managed-pointers/
 - 🇧🇷 Português — https://www.marilioalmeida.com/pt/blog/ponteiros-gerenciados/
 
 ## What it shows
